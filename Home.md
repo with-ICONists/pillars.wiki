@@ -22,7 +22,7 @@ The medium term will consist of using funds accumulated to ensure further sustai
 This could be through a community lead project to create a revenue producing DApp or business. We would also like to leverage on successes in this stage to pursue further sponsorship/funding routes and to consider (should more positive market conditions arise) launching a node. Not only to (hopefully at this point) produce revenue, but also to enable DAO/ICON community members to vote directly on the CPS.
 The details of what projects/ventures are pursued in this stage should be lead by those within the DAO, with the variety of skillsets/knowledge represented within it.
 
-##Long term
+## Long term
 Long term we would hope to formalise the DAO, build rapport of the DAO within the community and we would like to pursue having a %age of network inflation directed to the DAO (capital already allocated to the 'community', to allow the community to pursue community initiatives).
 
 # Proposals
@@ -39,16 +39,16 @@ For DAO votes, proposals will first pass through a layer of councillors. The cou
 
 # Participation
 ## Good Participation
-- * Councillors judging on whether to submit a proposal, based purely on if the proposal meets the guidance notes and has reasonable* community support (as evidenced in DAO discussion channels).
-- * Contributing and giving feedback regularly to proposal submissions and discussion around the future and sustainability of the DAO.
+- Councillors judging on whether to submit a proposal, based purely on if the proposal meets the guidance notes and has reasonable* community support (as evidenced in DAO discussion channels).
+- Contributing and giving feedback regularly to proposal submissions and discussion around the future and sustainability of the DAO.
 *reasonable to be defined as at least a balanced opinion in the community.
 
 ### Rewards
 TBD
 
 ## Bad Participation
-- * Councillors rejecting proposals based on their own view of the proposal, and not whether it meets specification.
-- * Not contributing to discussion of a proposal in the DAO channel available (prior to submission), especially if followed by a negative response.
+- Councillors rejecting proposals based on their own view of the proposal, and not whether it meets specification.
+- Not contributing to discussion of a proposal in the DAO channel available (prior to submission), especially if followed by a negative response.
 
 ### Penalties
 Exclusion from votes for a period of time (ie. a Q)
