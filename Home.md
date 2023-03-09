@@ -44,14 +44,16 @@ For DAO votes, proposals will first pass through a layer of councillors. The cou
 *reasonable to be defined as at least a balanced opinion in the community.
 
 ### Rewards
-TBD
+Any of the below, as appropriate:
+- TBD
 
 ## Bad Participation
 - Councillors rejecting proposals based on their own view of the proposal, and not whether it meets specification.
 - Not contributing to discussion of a proposal in the DAO channel available (prior to submission), especially if followed by a negative response.
 
 ### Penalties
-Exclusion from votes for a period of time (ie. a Q)
-Removal of accumulated benefits (if any)
-Removal from the council
-Removal from the DAO
+Any of the below, as appropriate:
+- Exclusion from votes for a period of time (ie. a Q)
+- Removal of accumulated benefits (if any)
+- Removal from the council
+- Removal from the DAO
