@@ -5,6 +5,7 @@ with ICONists is a DAO designed to empower the community to collaborate on initi
 1. Submitting personal initiatives that they wish to develop. 
 2. Gathering a team to develop initiatives together as a working group. 
 3. Merging working groups minimizing costs to the DAO.
+4. Bringing forward ideas on how to ensure the DAO's sustainability, ensuring that the above points can continue.
 
 The DAO members can hop onto roles in the special interest / user groups. Leveraging their interest already in adopting roles within the community.
 
