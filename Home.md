@@ -6,8 +6,9 @@ with ICONists is a DAO designed to expand on existing community initiatives with
 This group builds on the work and activities already established by the community managers Arosh and John, but moves to give greater transparency to these activities, give a platform for community feedback and suggestion and empower the community to collaborate on their own initiatives independent of the CM's, including but not limited to; 
 1. Submitting personal initiatives that they wish to develop. 
 2. Gathering a team to develop initiatives together as a working group. 
-3. Merging working groups minimizing costs to the DAO.
-4. Bringing forward ideas on how to ensure the DAO's sustainability, ensuring that the above points can continue.
+3. Working together to feedback on current initiative and improve them over time.
+4. Merging working groups minimizing costs to the DAO.
+5. Bringing forward ideas on how to ensure the DAO's sustainability, ensuring that the above points can continue.
 
 The DAO members can hop onto roles in the special interest / user groups. Leveraging their interest already in adopting roles within the community.
 
