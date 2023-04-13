@@ -1,7 +1,9 @@
 # Welcome to the with ICONists pillars wiki!
 
 # Purpose
-with ICONists is a DAO designed to empower the community to collaborate on initiatives, including but not limited to; 
+with ICONists is a DAO designed to expand on existing community initiatives within the Discord server, currently centred around the Zealy platform. By bringing more active and engaged community members into a structured group format the DAO will enable individuals with a drive to reach the next level of involvement with the ICON Project to design and enact more complex campaigns that are more difficult to run via Zealy alone.
+
+This group builds on the work and activities already established by the community managers Arosh and John, but moves to give greater transparency to these activities, give a platform for community feedback and suggestion and empower the community to collaborate on their own initiatives independent of the CM's, including but not limited to; 
 1. Submitting personal initiatives that they wish to develop. 
 2. Gathering a team to develop initiatives together as a working group. 
 3. Merging working groups minimizing costs to the DAO.
@@ -14,16 +16,18 @@ The DAO members can hop onto roles in the special interest / user groups. Levera
 The initial phase of the DAO will be a soft launch on testnet. This will allow onboarding of identified community members with a diverse skillset and involvement in the ecosystem. The focus of this stage will be to judge individuals 'liveness', ability to understand and interact with the DAO. This will also give opportunity to test different methods of governance to ensure the DAO is ideal for purpose and fits the ideals of the community.
 As a member of the DAO during this early stage, we would value any feedback you can give during this process.
 
+Also during the testnet phase, special attention will be given to detail the work and current initiatives running via Community Managers within the community. This can then facilitate an open forum with the community around the effectiveness of these initiatives and any ideas for improvement or additional development of them.
+
 Once the testnet environment has resulted in a firm build for the DAO, we will move the DAO to mainnet. The focus of the DAO at this stage will be to plan and strategise revenue sources for its future sustainability, including a roadmap of long term goals. Aside from seeking Grant / CPS funding, this could involve a variety of community projects leveraging on the groups shared skills or pursuing various services in the Web3 space (or beyond). The goal of this stage would be to produce a 'warchest' of funds for the DAO to pursue its future interests.
 As a member of the DAO during this stage we would value any input on potential grassroots options for funding. (ie. launch an NFT collection, host events for another project, staff an event for sponsorship).
 
 ## Medium term 
 The medium term will consist of using funds accumulated to ensure further sustainable success for the DAO.
-This could be through a community lead project to create a revenue producing DApp or business. We would also like to leverage on successes in this stage to pursue further sponsorship/funding routes and to consider (should more positive market conditions arise) launching a node. Not only to (hopefully at this point) produce revenue, but also to enable DAO/ICON community members to vote directly on the CPS.
+This could be through community lead projects (supported by CMs and contact with the foundation) to create a revenue producing project or business. We would also like to leverage on successes in this stage to pursue further sponsorship/funding routes and to consider (should more positive market conditions arise) launching a node. Not only to (hopefully at this point) produce revenue, but also to enable DAO/ICON community members to vote directly on the CPS.
 The details of what projects/ventures are pursued in this stage should be lead by those within the DAO, with the variety of skillsets/knowledge represented within it.
 
 ## Long term
-Long term we would hope to formalise the DAO, build rapport of the DAO within the community and we would like to pursue having a %age of network inflation directed to the DAO (capital already allocated to the 'community', to allow the community to pursue community initiatives).
+Long term we would hope to formalise the DAO, build rapport of the DAO within the community and we would like to pursue having a %age of network inflation directed to the DAO (capital already allocated to the 'community', to allow the community to pursue community initiatives). The smoothest implementation of such could be a validator node, set up early in the DAO's lifetime and developed over time to be capable of CPS participation.
 
 # Proposals
 For DAO votes, proposals will first pass through a layer of councillors. The councillors will be a group of 5 independents (not members/clear affiliated with teams established on the network) that will be reshuffled on a quarterly basis. The details of which will be settled on during the testnet phase of the DAO. The principle role of the Council is to secure that rogue submissions cant be passed to DAO vote, not to influence it.
@@ -44,8 +48,8 @@ For DAO votes, proposals will first pass through a layer of councillors. The cou
 *reasonable to be defined as at least a balanced opinion in the community.
 
 ### Rewards
-Any of the below, as appropriate:
-- TBD
+Initially, a reward basis may be difficult as a sustainable model for revenue must first be designed and implemented. In the future however there could be a system created to allow the payment of some form of dividend for active engagement with the group and its initiatives.
+- This could be done by utilising in-discord currency system to make notes of participation via off-chain (rep) tokens.
 
 ## Bad Participation
 - Councillors rejecting proposals based on their own view of the proposal, and not whether it meets specification.
