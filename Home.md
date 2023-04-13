@@ -3,6 +3,8 @@
 # Purpose
 with ICONists is a DAO designed to expand on existing community initiatives within the Discord server, currently centred around the Zealy platform. By bringing more active and engaged community members into a structured group format the DAO will enable individuals with a drive to reach the next level of involvement with the ICON Project to design and enact more complex campaigns that are more difficult to run via Zealy alone.
 
+In line with the above, any community involvement/engagement campaigns run through the ICON Discord and/or Zealy can be assumed under the scope of 'with ICOnists'
+
 This group builds on the work and activities already established by the community managers Arosh and John, but moves to give greater transparency to these activities, give a platform for community feedback and suggestion and empower the community to collaborate on their own initiatives independent of the CM's, including but not limited to; 
 1. Submitting personal initiatives that they wish to develop. 
 2. Gathering a team to develop initiatives together as a working group. 
